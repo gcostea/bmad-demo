@@ -1,0 +1,15 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "fractal-cli"
+dynamic = ["version"]
+description = "Render ASCII fractals in your terminal."
+requires-python = ">=3.10"
+
+[tool.hatch.version]
+path = "src/fractal_cli/__init__.py"
+
+[project.scripts]
+fractal = "fractal_cli.main:main"
